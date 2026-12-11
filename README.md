@@ -93,7 +93,11 @@ surfaceguardAI-dlgenai-project/
 
 ## Deployment
 
-Deployed at Streamlit: 
+Deployed at Streamlit: https://surfaceguard-ai-ss21.streamlit.app/
+
+## Deployed App Demo
+
+<img width="301" height="272" alt="image" src="https://github.com/user-attachments/assets/2c5b73cf-57cc-4b27-9e41-49024f0040de" />
 
 ## Author
 
