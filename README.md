@@ -70,18 +70,14 @@ SegFormer-B3 achieved the best individual model performance among the three arch
 ## Repository Structure
 
 ```text
-surfaceguardAI-dlgenai-project/
+SurfaceGuard-AI/
 ├── README.md
-├── notebook/
-├── report/
+├── .gitignore
+├── Final_Notebook.ipynb
+├── Project Report.pdf
 ├── app.py
-├── requirements.txt
 ├── models.py
-├── milestone-1.ipynb
-├── milestone-2.ipynb
-├── milestone-3.ipynb
-├── milestone-4.ipynb
-└── milestone-5.ipynb
+└── requirements.txt
 ```
 
 ## Future Improvements
